@@ -1,0 +1,4 @@
+# Add to ~/.codex/config.toml after setting AIHUBMAX_API_KEY in your environment
+[mcp_servers.aihub]
+url = "https://api.aihubmax.com/mcp"
+bearer_token_env_var = "AIHUBMAX_API_KEY"
