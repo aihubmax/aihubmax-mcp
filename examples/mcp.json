@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "aihub": {
+      "type": "streamable-http",
+      "url": "https://api.aihubmax.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_AIHUBMAX_API_KEY>"
+      }
+    }
+  }
+}
