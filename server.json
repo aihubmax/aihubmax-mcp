@@ -1,7 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.aihubmax/aihubmax-mcp",
+  "title": "AihubMax Multimodal AI Gateway",
   "description": "Unified multimodal MCP server for image, video, music, speech, and complex PDF parsing.",
+  "websiteUrl": "https://aihubmax.com/en/docs/mcp",
+  "icons": [
+    {
+      "src": "https://aihubmax.com/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/aihubmax/aihubmax-mcp",
     "source": "github"
@@ -14,9 +25,16 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer token using your AihubMax API key",
-          "isRequired": true,
-          "isSecret": true
+          "description": "Bearer authentication header using your AihubMax API key",
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "description": "AihubMax API key from https://api.aihubmax.com/keys",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "sk-..."
+            }
+          }
         }
       ]
     }
