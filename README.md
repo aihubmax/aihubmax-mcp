@@ -5,6 +5,7 @@ Connect **Claude Code**, **OpenAI Codex CLI**, **Cursor**, **Cline**, **Cherry S
 No local daemon or server deployment is required—this repository provides official client configuration templates, MCP Registry descriptors (`server.json` / `glama.json`), and usage patterns for connecting to `https://api.aihubmax.com/mcp`.
 
 - **Endpoint**: `https://api.aihubmax.com/mcp` (Stateless Streamable HTTP / JSON-RPC 2.0)
+- **Official MCP Registry ID**: `io.github.aihubmax/aihubmax-mcp`
 - **Authentication**: HTTP header `Authorization: Bearer <YOUR_AIHUBMAX_API_KEY>` *(never pass API keys in URL query parameters; query-string keys are rejected with HTTP 400)*
 - **Get an API Key**: [AihubMax API Keys](https://api.aihubmax.com/keys)
 - **Full Documentation**: [MCP Guide (EN)](https://aihubmax.com/en/docs/mcp) · [中文文档](https://aihubmax.com/docs/mcp) · [Model Plaza](https://aihubmax.com/en/models/)
